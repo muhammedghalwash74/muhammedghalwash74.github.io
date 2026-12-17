@@ -82,20 +82,26 @@ nav .links a:hover{color:var(--ink)}
 </div></header>
 
 <style>
-.pgrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px;margin-top:48px}
+.pgrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;margin-top:48px}
 .pcard{background:var(--bg2);border:1px solid var(--line);border-radius:16px;padding:32px}
 .pcard .meta{color:var(--soft);font-size:15px;margin-top:10px}
 .pcard .who{color:var(--sky);font-size:15px;font-weight:600;margin-top:18px}
-.pcard.star{background:var(--sky);color:var(--bg);border-color:var(--sky)}
+.pcard.star{grid-column:1/-1;background:var(--sky);color:var(--bg);border-color:var(--sky);display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:40px;align-items:center;padding:44px}
 .pcard.star .meta,.pcard.star .who{color:var(--bg)}
-.pcard.star .big{font-size:clamp(28px,3vw,40px);font-weight:300;line-height:1.1;margin-top:22px}
+.badge{display:inline-block;background:var(--bg);color:var(--sky);font-weight:700;font-size:16px;padding:9px 18px;border-radius:999px;margin-bottom:20px}
+.pcard.star .big{font-size:clamp(30px,3.6vw,48px);font-weight:600;line-height:1.08;margin-top:18px}
+.pcard.star .desc{margin-top:16px;max-width:580px}
+.zero{border-left:2px solid var(--bg);padding-left:40px}
+.zero b{display:block;font-size:clamp(110px,15vw,200px);font-weight:700;line-height:.85}
+.zero span{display:block;font-size:19px;font-weight:600;margin-top:12px}
+@media(max-width:900px){.pcard.star{grid-template-columns:1fr;padding:32px}.zero{border-left:0;border-top:2px solid var(--bg);padding:24px 0 0}}
 @media(max-width:720px){.pgrid{grid-template-columns:1fr}}
 </style>
 <section class="band" id="projects"><div class="wrap">
 <p class="label">Projects</p>
 <h2>Selected work at Innovo Building Group</h2>
 <div class="pgrid">
-<article class="pcard star"><h3>Soul North Coast</h3><p class="meta">Emaar Misr · Luxury villa resort · Ras El Hekma</p><p class="big">7 villa types coordinated with zero clashes.</p><p class="who">BIM Structural Engineer · BIM Coordinator</p></article>
+<article class="pcard star"><div><p class="badge">BIM Coordinator</p><h3>Soul North Coast</h3><p class="meta">Emaar Misr · Luxury villa resort · Ras El Hekma</p><p class="big">Coordinated 7 villa types to zero clashes.</p><p class="desc">Federated structural, architectural and MEP models in Navisworks, ran the clash tests and tracked every issue to closure on ACC.</p><p class="who">Also BIM Structural Engineer on the project</p></div><div class="zero"><b>0</b><span>clashes across 7 villa types</span></div></article>
 <article class="pcard"><h3>Marassi Red Sea</h3><p class="meta">Emaar Misr &amp; Citystars · Integrated tourism destination · Red Sea coast</p><p class="who">BIM Structural Engineer</p></article>
 <article class="pcard"><h3>Park St. Edition</h3><p class="meta">Sky Innovo Developments · Mixed-use development · New Cairo</p><p class="who">BIM Structural Engineer</p></article>
 <article class="pcard"><h3>Saada</h3><p class="meta">Horizon Egypt Developments · C03 commercial building</p><p class="who">BIM Structural Engineer</p></article>
